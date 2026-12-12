@@ -1,26 +1,61 @@
-// @ts-check
+
+ // @ts-check
+
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-// https://astro.build/config
 export default defineConfig({
-	integrations: [
-		starlight({
-			title: 'My Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
-			sidebar: [
-				{
-					label: 'Guides',
-					items: [
-						// Each item here is one entry in the navigation menu.
-						{ label: 'Example Guide', slug: 'guides/example' },
-					],
-				},
-				{
-					label: 'Reference',
-					items: [{ autogenerate: { directory: 'reference' } }],
-				},
-			],
-		}),
-	],
+  integrations: [
+    starlight({
+      title: 'JavaScript Learning',
+
+      social: [
+        {
+          icon: 'github',
+          label: 'GitHub',
+          href: 'https://github.com/yuanyinchen/javascript-learning',
+        },
+      ],
+
+      sidebar: [
+        {
+          label: 'JavaScript Language',
+          items: [
+            { autogenerate: { directory: 'language' } },
+          ],
+        },
+        {
+          label: 'Browser & Web APIs',
+          items: [
+            { autogenerate: { directory: 'browser' } },
+          ],
+        },
+        {
+          label: 'Node.js & Runtime',
+          items: [
+            { autogenerate: { directory: 'nodejs' } },
+          ],
+        },
+        {
+          label: 'Algorithms & Data Structures',
+          items: [
+            { autogenerate: { directory: 'algorithms' } },
+          ],
+        },
+        {
+          label: 'Practical JavaScript',
+          items: [
+            { autogenerate: { directory: 'practical' } },
+          ],
+        },
+        {
+          label: 'Testing & Tooling',
+          items: [
+            { autogenerate: { directory: 'tooling' } },
+          ],
+        },
+      ],
+    }),
+  ],
 });
+

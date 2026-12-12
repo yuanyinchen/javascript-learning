@@ -1,40 +1,128 @@
+
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: JavaScript Learning
+description: Learn JavaScript by writing, running, and understanding code.
+template: splash
+
 hero:
-  tagline: Congrats on setting up a new Starlight project!
-  image:
-    file: ../../assets/houston.webp
+  title: Learn JavaScript by Doing.
+  tagline: Understand the language. Write real code. Verify everything.
   actions:
-    - text: Example Guide
-      link: /guides/example/
+    - text: Start Learning
+      link: /language/advanced-functions/closures/
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
+      variant: primary
+    - text: GitHub
+      link: https://github.com/yuanyinchen/javascript-learning
       icon: external
-      variant: minimal
+      variant: secondary
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-## Next steps
+A free, open-source JavaScript learning resource featuring practical examples, clear explanations, and hands-on exercises.
 
-<CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
-	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
-	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
-	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
-	</Card>
+---
+
+## Explore Topics
+
+<CardGrid>
+
+  <Card title="JavaScript Language" icon="seti:javascript">
+    - Fundamentals & Data Types
+    - Functions & Scope
+    - [Closures & Recursion](/language/advanced-functions/closures/)
+    - Objects, Arrays, Map & Set
+    - Prototypes & Classes
+    - Promises & Async/Await
+    - Iterators & Generators
+    - Modules & Error Handling
+  </Card>
+
+  <Card title="Algorithms & Data Structures" icon="puzzle">
+    - Arrays & Strings
+    - Hash Maps & Sets
+    - Two Pointers
+    - Sliding Window
+    - Stacks & Queues
+    - Linked Lists & Binary Search
+    - Trees & Graphs
+    - Greedy & Dynamic Programming
+  </Card>
+
+  <Card title="Browser & Web APIs" icon="document">
+    - DOM Manipulation
+    - Events & Event Delegation
+    - Forms & Validation
+    - Fetch API & Networking
+    - Cookies & Browser Storage
+    - Web Components
+  </Card>
+
+  <Card title="Node.js & Runtime" icon="terminal">
+    - Modules & Package Management
+    - File System & Paths
+    - Processes & Environment
+    - Event Loop & Timers
+    - Streams & Buffers
+    - HTTP & CLI Development
+  </Card>
+
+  <Card title="Practical JavaScript" icon="setting">
+    - Debounce & Throttle
+    - Memoization & Currying
+    - Async Utilities
+    - Data Transformations
+    - Object & Array Utilities
+    - Small Practical Projects
+  </Card>
+
+  <Card title="Testing & Tooling" icon="approve-check-circle">
+    - Unit Testing & Assertions
+    - Debugging Techniques
+    - ESLint & Prettier
+    - npm & Build Tools
+    - Git & GitHub
+    - CI/CD & Automation
+  </Card>
+
 </CardGrid>
+
+---
+
+## Start with an Example
+
+<LinkCard
+  title="Understanding JavaScript Closures"
+  description="Explore lexical scope, private state, and independent closures through runnable code."
+  href="/language/advanced-functions/closures/"
+/>
+
+---
+
+## Learn. Write. Verify.
+
+**01 — Understand**
+
+Learn the concept through clear explanations.
+
+**02 — Predict**
+
+Think about what the code will do before running it.
+
+**03 — Write**
+
+Implement the example yourself.
+
+**04 — Verify**
+
+Run the code, inspect the output, and test edge cases.
+
+**05 — Go Deeper**
+
+Explore how and why it works.
+
+---
+
+*Free and open source. Built for curious developers.*
+
